@@ -54,7 +54,7 @@
     // Zwróć tekst z wielkich znaków 0-9 i A-F, bez przedrostka.
     // Przykład: naHex(13) ma zwrócić "D", naHex(255) ma zwrócić "FF".
     function naHex(liczba) {
-      return liczba.tostring(16);
+      return liczba.tostring(16).touppercase();
     }
 
     // POZIOM 2. Dopisz własne wiersze. Oczekiwany wynik policz najpierw ręcznie.
