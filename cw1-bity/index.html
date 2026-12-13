@@ -64,6 +64,7 @@
       //test
       console.log(nahex(13));
     }
+    
 
 
     // POZIOM 2. Dopisz własne wiersze. Oczekiwany wynik policz najpierw ręcznie.
@@ -214,7 +215,15 @@
         var opisHex = jakoTekst(hex);
         var tekstBity = opisBity.tekst;
         var tekstHex = opisHex.ok ? opisHex.tekst.toUpperCase() : opisHex.tekst;
-        miejsce.textContent = "Bity: " + tekstBity + ". Hex: " + tekstHex + ".";
+        var parzystosc;
+        
+        if (odczyt.liczba % 2 === 0) {
+            parzystosc = "Liczba jest parzysta.";
+        } else {
+            parzystosc = "Liczba jest nieparzysta.";
+        }
+        
+        miejsce.textContent = "Bity: " + tekstBity + ". Hex: " + tekstHex + ". " + parzystosc;
       } catch (blad) {
         miejsce.textContent = "Funkcja przerwała działanie: " + blad.message;
       }
