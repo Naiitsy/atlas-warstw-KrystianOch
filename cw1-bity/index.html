@@ -48,9 +48,6 @@
     // Przykład: naBity(13) ma zwrócić "1101". Liczba 0 ma zwrócić "0".
     function naBity(liczba) {
         return liczba.toString(2);
-      //test użycia
-
-      console.log(nabity(13));
     }
 
     // POZIOM 1.
@@ -61,15 +58,17 @@
     function naHex(liczba) {
         return liczba.toString(16).toUpperCase();
     
-      //test
-      console.log(nahex(13));
     }
     
 
 
     // POZIOM 2. Dopisz własne wiersze. Oczekiwany wynik policz najpierw ręcznie.
     // Przykład linii: { liczba: 16, bity: "10000", hex: "10" },
-    var mojeTesty = [];
+    var mojeTesty = [
+  { liczba: 0, bity: "0", hex: "0" },
+  { liczba: 16, bity: "10000", hex: "10" },
+  { liczba: 2748, bity: "101010111100", hex: "ABC" }
+];
 
     /* ========== PRZYRZĄD — poniżej nie musisz nic zmieniać na poziomie 0 ========== */
 
